@@ -30,7 +30,7 @@ Preparing a structured report that summarizes findings and provides actionable b
 
   Start by cloning the project repository:
 
-  git clone https://github.com/amlanmohanty1/customer-trends-data-analysis-SQL-Python-PowerBI.git
+  git clone  https://github.com/esorthapa/customer_behavior_analysis
   cd customer-trends-data-analysis-SQL-Python-PowerBI
 
 2. **Open Jupyter Notebook**
